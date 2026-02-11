@@ -1,0 +1,27 @@
+meta {
+  name: Create Vinyl
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/vinyls
+  body: json
+  auth: none
+}
+
+headers {
+  X-Role: gerant
+}
+
+body:json {
+  {
+    "title": "Abbey Road",
+    "artist": "698c90790003f805253771ef",
+    "year": 1969,
+    "price": 25,
+    "condition": "neuf",
+    "description": "Original pressing",
+    "stock": 5
+  }
+}

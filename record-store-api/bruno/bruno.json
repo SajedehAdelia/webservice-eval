@@ -1,0 +1,11 @@
+{
+    "version": "1",
+    "name": "Record Store API",
+    "type": "collection",
+    "ignore": [
+        ".git",
+        "node_modules",
+        "dist",
+        ".env"
+    ]
+}

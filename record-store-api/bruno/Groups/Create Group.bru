@@ -1,0 +1,25 @@
+meta {
+  name: Create Group
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/groups
+  body: json
+  auth: none
+}
+
+headers {
+  X-Role: gerant
+}
+
+body:json {
+  {
+    "name": "The Rolling Stones",
+    "members": ["Mick", "Keith", "Charlie", "Ronnie"],
+    "formedYear": 1962,
+    "active": true,
+    "genre": "Rock"
+  }
+}
